@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sala 1 - El cofre del sótano</title>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/sala1.js" defer></script>
+</head>
+
+<body>
+    <main class="caja">
+        <h2>📦 Sala 1: El cofre del sótano</h2>
+        <p>
+            Bajas al sótano. Entre telarañas encuentras un viejo cofre cerrado
+            con una cerradura de números. La puerta de salida no se abre...
+            ¡la llave debe estar dentro del cofre!
+        </p>
+
+        <!-- Botones para investigar -->
+        <div>
+            <button id="btnExaminar">🔍 Examinar el cofre</button>
+            <button id="btnCerradura">🔒 Mirar la cerradura</button>
+            <button id="btnEscuchar">👂 Acercar la oreja</button>
+        </div>
+
+        <!-- Aquí aparecerán las pistas -->
+        <p id="pista">Investiga el cofre para encontrar pistas.</p>
+
+        <!-- Zona para escribir el código -->
+        <div>
+            <input type="text" id="codigo" placeholder="Escribe el código">
+            <button id="btnComprobar">Comprobar</button>
+        </div>
+
+        <p id="mensaje"></p>
+        <p>Intentos restantes: <span id="intentos">3</span></p>
+
+        <!-- Solo se muestra al resolver la sala -->
+        <button id="btnSiguiente" class="oculto">Ir a la sala 2 🚪</button>
+    </main>
+</body>
+
+</html>
