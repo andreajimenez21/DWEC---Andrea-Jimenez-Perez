@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sala 2 - La biblioteca maldita</title>
+    <!-- Fuente de terror para los títulos (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+    <!-- Hoja de estilos común a todas las pantallas -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <!-- defer: el script se ejecuta cuando el HTML ya está cargado -->
+    <script src="js/sala2.js" defer></script>
+</head>
+
+<body>
+    <main class="caja">
+        <h2>📚 Sala 2: La biblioteca maldita</h2>
+        <p>
+            Con la llave abres una puerta y entras en una biblioteca polvorienta.
+            En una estantería hay cinco libros de colores. Uno de ellos parece falso...
+        </p>
+
+        <!-- Libros: cada botón muestra la pista guardada en el Map -->
+        <div>
+            <button id="btnRojo">📕 Rojo</button>
+            <button id="btnVerde">📗 Verde</button>
+            <button id="btnAzul">📘 Azul</button>
+            <button id="btnNaranja">📙 Naranja</button>
+            <button id="btnNegro">📓 Negro</button>
+        </div>
+
+        <!-- Aquí aparecerán las pistas -->
+        <p id="pista">Abre los libros para encontrar pistas.</p>
+
+        <!-- Contador de libros leídos (es el tamaño del Set) -->
+        <p>Libros leídos: <span id="leidos">0</span> de 5</p>
+        <button id="btnRevisar">📜 Ordenar las pistas</button>
+
+        <!-- Zona para escribir la respuesta -->
+        <div>
+            <input type="text" id="respuesta" placeholder="Escribe la palabra secreta">
+            <button id="btnComprobar">Comprobar</button>
+        </div>
+
+        <p id="mensaje"></p>
+        <p>Intentos restantes: <span id="intentos">3</span></p>
+
+        <!-- Solo se muestra al resolver la sala -->
+        <button id="btnSiguiente" class="oculto">Ir a la sala 3 🚪</button>
+    </main>
+</body>
+
+</html>
