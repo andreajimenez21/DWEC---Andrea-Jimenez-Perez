@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sala 3 - El desván de los fantasmas</title>
+    <!-- Fuente de terror para los títulos (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+    <!-- Hoja de estilos común a todas las pantallas -->
+    <link rel="stylesheet" href="css/estilos.css">
+    <!-- type="module": permite usar import/export en el script.
+         Los módulos ya funcionan como defer y solo van con un servidor (Live Server). -->
+    <script type="module" src="js/sala3.js"></script>
+</head>
+
+<body>
+    <main class="caja">
+        <h2>👻 Sala 3: El desván de los fantasmas</h2>
+        <p>
+            Subes al desván. Dos figuras transparentes flotan junto a un espejo.
+            Ellas saben cómo salir... pero solo hablarán si les ofreces lo que buscan.
+        </p>
+
+        <!-- Botones para hablar con los fantasmas -->
+        <div>
+            <button id="btnFantasma">👻 Hablar con la Dama Gris</button>
+            <button id="btnEspectro">💀 Hablar con el Espectro</button>
+            <button id="btnContar">🔢 Contar fantasmas</button>
+        </div>
+
+        <!-- Aquí aparecerán las pistas -->
+        <p id="pista">Habla con los fantasmas.</p>
+
+        <!-- Zona para escribir la ofrenda -->
+        <div>
+            <input type="text" id="ofrenda" placeholder="¿Qué les ofreces?">
+            <button id="btnOfrecer">Ofrecer</button>
+        </div>
+
+        <p id="mensaje"></p>
+        <p>Intentos restantes: <span id="intentos">3</span></p>
+
+        <!-- Solo se muestra al escapar -->
+        <button id="btnSiguiente" class="oculto">Volver a empezar 🏠</button>
+    </main>
+</body>
+
+</html>
